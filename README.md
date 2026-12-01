@@ -45,7 +45,7 @@
 
 [简体中文](#mango-markdown-编辑器xp-便携版)
 
-This is a Windows portable edition of **Mango Markdown Editor**, compiled, localized, and adapted from the original author's source code https://github.com/egrcc/Mango. No new editor was developed. The modifications mainly focus on runtime compatibility, offline math rendering, and Chinese localization, while retaining the original project's core functionality.
+This is a Windows portable edition of **Mango Markdown Editor** https://github.com/egrcc/Mango, compiled, localized, and adapted from the original author's source code. No new editor was developed. The modifications mainly focus on runtime compatibility, offline math rendering, and Chinese localization, while retaining the original project's core functionality.
 
 **This is an adapted and compiled version of the original software. The original software and its copyrights belong to the original author.**
 
