@@ -2,7 +2,7 @@
 ## [下载最新版Download Latest Release](https://github.com/CSLRJ/Mango-XP-Portable/releases/latest)
 ## [English](#english)
 
-这是基于原作者 **Mango Markdown Editor** 源代码编译、汉化并适配的 Windows XP 便携版本。本项目没有重新开发编辑器，主要工作是调整运行环境、实现本地公式渲染及界面汉化，同时保留原项目的核心功能。
+这是基于原作者 **Mango Markdown Editor** https://github.com/egrcc/Mango 源代码编译、汉化并适配的 Windows XP 便携版本。本项目没有重新开发编辑器，主要工作是调整运行环境、实现本地公式渲染及界面汉化，同时保留原项目的核心功能。
 
 **本项目是原软件的适配与编译版本，原软件及其版权归原作者所有。**
 
@@ -45,7 +45,7 @@
 
 [简体中文](#mango-markdown-编辑器xp-便携版)
 
-This is a Windows portable edition of **Mango Markdown Editor**, compiled, localized, and adapted from the original author's source code. No new editor was developed. The modifications mainly focus on runtime compatibility, offline math rendering, and Chinese localization, while retaining the original project's core functionality.
+This is a Windows portable edition of **Mango Markdown Editor**, compiled, localized, and adapted from the original author's source code https://github.com/egrcc/Mango. No new editor was developed. The modifications mainly focus on runtime compatibility, offline math rendering, and Chinese localization, while retaining the original project's core functionality.
 
 **This is an adapted and compiled version of the original software. The original software and its copyrights belong to the original author.**
 
