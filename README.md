@@ -2,17 +2,25 @@
 ## [下载最新版Download Latest Release](https://github.com/CSLRJ/Mango-XP-Portable/releases/latest)
 ## [English](#english)
 
-这是基于原作者 **Mango Markdown Editor** https://github.com/egrcc/Mango 源代码编译、汉化并适配的 Windows XP 便携版本。本项目没有重新开发编辑器，主要工作是调整运行环境、实现本地公式渲染及界面汉化，同时保留原项目的核心功能。
+Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的 Windows 系统之一，仍然有一些忠实用户。时至今日，能够在 Windows xp 系统上运行的 md 编辑器非常少见。我尝试了 CuteMarkEd 软件，它支持 xp 系统，但对公式的支持能力不足。
 
-**本项目是原软件的适配与编译版本，原软件及其版权归原作者所有。**
+幸运的是，我找到了公式渲染能力较强的项目 [https://github.com/egrcc/Mango](https://github.com/egrcc/Mango) ，我根据作者的源代码进行了少量改造，增加部分功能，针对老旧硬件进行优化，形成了一个完全便携的软件（不写注册表、不在其他地方保存配置文件） ，帮助 Windows xp 、Windows 7 等老旧操作系统的用户阅读和编辑带有公式的md文档。
 
 ## 主要特点
 
 - **支持 Windows XP**：已在 Windows XP SP3（32 位）实机验证通过，同时支持 Windows 11。
-- **绿色便携**：无需安装，不写入注册表，不在程序目录以外创建软件配置文件。
+- **绿色便携**：无需安装，不写入注册表，不在程序目录以外创建软件配置文件，临时文件也可留在程序目录内。
 - **完全离线**：MathJax 公式引擎及所需资源全部本地部署，断网也能正常渲染数学公式。
-- **中文界面**：菜单、工具栏、提示信息及内置帮助文档均已汉化。
-- **核心功能保留**：支持 Markdown 编辑、实时预览、代码高亮、文件打开与保存。
+- **多语言界面**：支持简体中文、繁體中文、English，菜单、工具栏提示与内置帮助文档均可切换。
+- **Markdown 编辑与预览**：支持代码高亮、表格、图片；为降低老旧电脑键入延迟，采用手动渲染（点击“生成预览”才重新渲染）。
+- **数学公式**：基于本地 MathJax，支持分数、根号、上下标、积分、求和、矩阵等 LaTeX 公式。
+- **保存与另存为分离**：保存图标（Ctrl+S）直接覆盖当前文件；新建或只读文档自动转为另存为，另有“另存为”（Shift+Ctrl+S）。
+- **未保存提示**：工具栏右侧显示“未保存”图标，保存后自动消失。
+- **设置菜单**：可分别调整代码字号、预览字号、大纲字号；预览字号对正文、标题及代码块均生效。
+- **左侧树状大纲**：依据 #~###### 标题自动生成，可折叠、可拖动宽度、可显示/隐藏；点击标题后编辑区与预览区都跳转到该标题并置顶显示。
+- **编辑/预览分隔条**：可拖动调整两区占比并自动记住；两区按比例同步滚动。
+- **深色/浅色主题**：可在“设置 → 主题”中切换。
+- **记忆上次文档**：关闭后记住上次打开的文档（只缓存一个路径），下次启动自动打开。
 
 ## 软件截图
 
@@ -22,7 +30,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| `source-code.7z` | 修改后的完整源码 |
+| `dist/Mango-source-code-v1.0.4.7z` | 修改后的完整源码（v1.0.4） |
 | `LICENSE` | 原项目许可证 |
 
 ## 使用方法
@@ -45,17 +53,25 @@
 
 [简体中文](#mango-markdown-编辑器xp-便携版)
 
-This is a Windows portable edition of **Mango Markdown Editor** https://github.com/egrcc/Mango, compiled, localized, and adapted from the original author's source code. No new editor was developed. The modifications mainly focus on runtime compatibility, offline math rendering, and Chinese localization, while retaining the original project's core functionality.
+Markdown is a document format that balances light‑weightedness and typesetting performance. As one of the most iconic Windows operating systems, Windows XP still retains a group of loyal users. Even today, there are very few Markdown editors capable of running on Windows XP. I tried CuteMarkEd; it works on Windows XP but lacks adequate support for mathematical formulas.
 
-**This is an adapted and compiled version of the original software. The original software and its copyrights belong to the original author.**
+Fortunately, I discovered the project with robust formula‑rendering capabilities at [https://github.com/egrcc/Mango](https://github.com/egrcc/Mango). I made small modifications to the original author’s source code, added several features, and carried out optimizations for legacy hardware. This yielded a fully portable piece of software — it does not write to the Registry and never stores configuration files elsewhere. It helps users of legacy operating systems including Windows XP and Windows 7 read and edit Markdown documents with embedded formulas.
 
 ## Features
 
 - **Windows XP support**: Tested and verified on a real Windows XP SP3 (32-bit) system. Also supports Windows 11.
-- **Portable**: No installation required. Does not write to the Windows Registry or create application configuration files outside its own directory.
+- **Portable**: No installation required. Does not write to the Windows Registry or create application configuration files outside its own directory; temporary files also stay inside the program directory.
 - **Fully offline**: MathJax and all required resources are stored locally. Mathematical formulas render without an Internet connection.
-- **Chinese interface**: Menus, toolbars, tooltips, and built-in documentation have been translated into Chinese.
-- **Core functionality retained**: Markdown editing, live preview, syntax highlighting, and file operations.
+- **Multilingual interface**: Simplified Chinese, Traditional Chinese and English; menus, toolbar tooltips and built-in documentation can all be switched.
+- **Markdown editing & preview**: Syntax highlighting, tables and images. To reduce typing lag on legacy hardware, the preview is rendered manually (click "Render preview").
+- **Math formulas**: Based on local MathJax, supports fractions, roots, subscripts/superscripts, integrals, sums, matrices and other LaTeX formulas.
+- **Separate save / save as**: The save button (Ctrl+S) overwrites the current file directly; new or read-only documents switch to Save As, with a dedicated "Save As" (Shift+Ctrl+S).
+- **Unsaved indicator**: A "not saved" icon appears on the right side of the toolbar and disappears after saving.
+- **Settings menu**: Adjust code font size, preview font size and outline font size separately; the preview size applies to body text, headings and code blocks.
+- **Outline tree on the left**: Auto-generated from #~###### headings, collapsible, resizable and hideable; clicking a heading jumps both the editor and the preview to that heading, pinned to the top.
+- **Editor/preview splitter**: Drag to adjust the ratio and it is remembered; the two panes scroll in sync proportionally.
+- **Light / dark theme**: Switch via "Settings → Theme".
+- **Remember last document**: Remembers the last opened document (only one cached path) and reopens it on startup.
 
 ## Screenshots
 
@@ -65,7 +81,7 @@ This is a Windows portable edition of **Mango Markdown Editor** https://github.c
 
 | File | Description |
 |---|---|
-| `source-code.7z` | Modified complete source code |
+| `dist/Mango-source-code-v1.0.4.7z` | Modified complete source code (v1.0.4) |
 | `LICENSE` | Original project license |
 
 ## Usage
