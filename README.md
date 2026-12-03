@@ -31,7 +31,7 @@ Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的
 
 | 文件 | 说明 |
 |---|---|
-| `dist/Mango-source-code-v1.0.4.7z` | 修改后的完整源码（v1.0.4） |
+| `Mango-source-code-v1.0.4.7z` | 修改后的完整源码（v1.0.4） |
 | `LICENSE` | 原项目许可证 |
 
 ## 使用方法
@@ -56,7 +56,7 @@ Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的
 
 Markdown is a document format that balances light‑weightedness and typesetting performance. As one of the most iconic Windows operating systems, Windows XP still retains a group of loyal users. Even today, there are very few Markdown editors capable of running on Windows XP. I tried CuteMarkEd; it works on Windows XP but lacks adequate support for mathematical formulas.
 
-Fortunately, I discovered the project with robust formula‑rendering capabilities at [https://github.com/egrcc/Mango](https://github.com/egrcc/Mango). I made small modifications to the original author’s source code, added several features, and carried out optimizations for legacy hardware. This yielded a fully portable piece of software — it does not write to the Registry and never stores configuration files elsewhere. It helps users of legacy operating systems including Windows XP and Windows 7 read and edit Markdown documents with embedded formulas.
+Fortunately, I discovered the project with robust formula‑rendering capabilities at [https://github.com/egrcc/Mango](https://github.com/egrcc/Mango). I made small modifications to the original author’s source code, added several features, and carried out optimizations for legacy hardware. This yielded a fully portable piece of software — it does not write to the Registry and never stores configuration files elsewhere. It helps users of legacy operating systems including Windows XP and Windows 7 read and edit Markdown documents with embedded mathematical formulas.
 
 ## Features
 
@@ -83,7 +83,7 @@ Fortunately, I discovered the project with robust formula‑rendering capabiliti
 
 | File | Description |
 |---|---|
-| `dist/Mango-source-code-v1.0.4.7z` | Modified complete source code (v1.0.4) |
+| `Mango-source-code-v1.0.4.7z` | Modified complete source code (v1.0.4) |
 | `LICENSE` | Original project license |
 
 ## Usage
