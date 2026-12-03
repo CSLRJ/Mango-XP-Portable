@@ -25,6 +25,7 @@ Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的
 ## 软件截图
 
 ![Mango Markdown 编辑器截图](截图/1.png)
+![Mango Markdown 编辑器截图](截图/2.png)
 
 ## 仓库文件
 
@@ -76,6 +77,7 @@ Fortunately, I discovered the project with robust formula‑rendering capabiliti
 ## Screenshots
 
 ![Mango Markdown Editor Screenshot](截图/1.png)
+![Mango Markdown Editor Screenshot](截图/2.png)
 
 ## Repository Files
 
