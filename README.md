@@ -1,5 +1,7 @@
 # Mango Markdown 编辑器（XP 便携版）
+
 ## [下载最新版Download Latest Release](https://github.com/CSLRJ/Mango-XP-Portable/releases/latest)
+
 ## [English](#english)
 
 Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的 Windows 系统之一，仍然有一些忠实用户。时至今日，能够在 Windows xp 系统上运行的 md 编辑器非常少见。我尝试了 CuteMarkEd 软件，它支持 xp 系统，但对公式的支持能力不足。
@@ -26,15 +28,15 @@ Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的
 
 ## 软件截图
 
-![Mango Markdown 编辑器截图](截图/11.png)  
-![Mango Markdown 编辑器截图](截图/12.png)
+![Mango Markdown 编辑器截图](%E6%88%AA%E5%9B%BE/11.png)  
+![Mango Markdown 编辑器截图](%E6%88%AA%E5%9B%BE/12.png)
 
 ## 仓库文件
 
 | 文件 | 说明 |
-|---|---|
+| --- | --- |
 | `Mango-XP-Portable-v1.1.2-Source-Code.zip` | 完整源码 |
-|`Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip`|完整源码|
+| `Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip` | 完整源码 |
 | `LICENSE` | 原项目许可证 |
 
 - `Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip`：会先展示不带公式的预览，等组件加载完毕后再渲染数学公式，预览打开体感更快。其他功能和 `Mango-XP-Portable-v1.1.2` 完全一样
@@ -52,18 +54,16 @@ Markdown 是兼顾轻量与排版效果的文档。Windows xp 作为最经典的
 本项目基于原作者源代码修改和编译，遵循原项目 GPL-3.0 许可证。原项目版权及相关权利归原作者所有，详情请参阅仓库中的 `LICENSE` 文件。
 
 ---
-<p style="text-align:right">
+
 LRJ  
 10 Dec, 2026  
 Wuhan, Hubei, China
-</p>
----
 
-<a id="english"></a>
+---
 
 # Mango Markdown Editor (Windows XP Portable Edition)
 
-[简体中文](#mango-markdown-编辑器xp-便携版)
+[简体中文](#mango-markdown-%E7%BC%96%E8%BE%91%E5%99%A8xp-%E4%BE%BF%E6%90%BA%E7%89%88)
 
 Markdown is a document format that balances light‑weightedness and typesetting performance. As one of the most iconic Windows operating systems, Windows XP still retains a group of loyal users. Even today, there are very few Markdown editors capable of running on Windows XP. I tried CuteMarkEd; it works on Windows XP but lacks adequate support for mathematical formulas.
 
@@ -89,18 +89,18 @@ Fortunately, I discovered the project with robust formula‑rendering capabiliti
 
 ## Screenshots
 
-![Mango Markdown Editor Screenshot](截图/21.png)  
-![Mango Markdown Editor Screenshot](截图/22.png)
+![Mango Markdown Editor Screenshot](%E6%88%AA%E5%9B%BE/21.png)  
+![Mango Markdown Editor Screenshot](%E6%88%AA%E5%9B%BE/22.png)
 
 ## Repository Files
 
 | File | Description |
-|---|---|
+| --- | --- |
 | `Mango-XP-Portable-v1.1.2-Source-Code.zip` | Complete source code |
-|`Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip`|Complete source code|
+| `Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip` | Complete source code |
 | `LICENSE` | Original project license |
 
-- `Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip`：It shows the preview without formulas first. Mathematical formulas will render after components finish loading for a snappier preview experience. All other features are the same as `Mango-XP-Portable-v1.1.2` . 
+- `Mango-XP-Portable-v1.1.2（预览后渲染公式）-Source-Code.zip`：It shows the preview without formulas first. Mathematical formulas will render after components finish loading for a snappier preview experience. All other features are the same as `Mango-XP-Portable-v1.1.2` .
 
 ## Usage
 
@@ -115,9 +115,9 @@ Thanks to the original Mango Markdown Editor author and related open-source cont
 This project is modified and compiled from the original source code and is distributed under the original project's GPL-3.0 license. Copyright and other rights to the original project remain with their respective owners. See the `LICENSE` file in this repository for details.
 
 ---
-<p style="text-align:right">
+
 LRJ  
 10 Dec, 2026  
 Wuhan, Hubei, China
-</p>
+
 ---
